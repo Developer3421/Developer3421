@@ -4,11 +4,11 @@
 
 # Oleg Kurylo — Developer Portfolio
 
-**🇺🇦 From Ukraine · 🇩🇪 Based in Germany · 💻 C# · Avalonia UI · .NET · React · PHP**
+**🇺🇦 From Ukraine · 🇩🇪 Based in Germany · 💻 C# · Avalonia UI · .NET · React · PHP · Java**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Developer3421-181717?style=flat&logo=github)](https://github.com/Developer3421)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-My%20Apps-0078D4?style=flat&logo=microsoft)](https://apps.microsoft.com)
-[![Insait Apps Website](https://img.shields.io/badge/Website-Insait%20Apps-6A0DAD?style=flat&logo=googlechrome)](http://insaitplatform.mywebcommunity.org)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-My%20Apps-0078D4?style=flat&logo=microsoft)](https://apps.microsoft.com/search/publisher?name=Oleh+Kurylo&hl=en-US&gl=US)
+[![Insait Apps Website](https://img.shields.io/badge/Website-Insait%20Apps-6A0DAD?style=flat&logo=googlechrome)](https://www.insaitapps.eu/)
 
 </div>
 
@@ -18,13 +18,13 @@
 
 ## About Me
 
-I'm **Oleg Kurylo**, a self-taught C# desktop developer originally from **Ukraine**, currently living in **Germany**.
+I'm **Oleg Kurylo**, a self-taught C# desktop and full-stack developer originally from **Ukraine**, currently living in **Germany**.
 
-My journey started in **2021** with small C# **WinForms** applications. After moving to Germany in **2022**, I continued evolving and spent **2023–2024** building more advanced C# **WPF** applications. In **2025** I migrated everything to the cross-platform **Avalonia UI** framework, completing and polishing all my desktop apps. In winter **2025** I began publishing my apps to the **Microsoft Store**.
+My journey started in **2021** with small C# **WinForms** applications. After moving to Germany in **2022**, I continued evolving and spent **2023–2024** building more advanced C# **WPF** applications. In **2025** I migrated everything to the cross-platform **Avalonia UI** framework, completing and polishing my desktop ecosystem. Starting in winter **2025** and expanding throughout **2026**, I scaled my presence on the **Microsoft Store** across 236 markets.
 
-Today I have **11 unique desktop applications** available on the Microsoft Store, all built around a *multi-window philosophy* and integrating either **external APIs** or **local AI** components. My flagship project is **Vetale Browser** — a full-featured Avalonia/Chromium browser with an embedded **Gemma 3 1B** local AI model that runs even on older hardware. The official **Insait Apps** platform website is at [insaitplatform.mywebcommunity.org](http://insaitplatform.mywebcommunity.org).
+My ecosystem revolves around a *multi-window, offline-first, and privacy-focused philosophy*, integrating **local AI** models or **external APIs**. My core focus is the **Insait** suite of productivity, developer, and media tools — led by **Insait Edit** (a modular C#/.NET IDE) and **Insait Text Editor**. The official **Insait Apps** platform website is live at [**insaitapps.eu**](https://www.insaitapps.eu/).
 
-Most recently I created my first **web applications** (React + TypeScript) and built a **hybrid Avalonia C# + React** desktop application. In early **2026** I also developed a **PHP portfolio website** featuring five interactive mini-applications (Calculator, To-Do, Quiz, BMI Calculator, Unit Converter) — all built in pure PHP without any external frameworks.
+Alongside desktop software, I build **web applications** (React + TypeScript), **ASP.NET Core** self-hosted web tools, and **JavaFX** cross-platform utilities.
 
 ---
 
@@ -32,18 +32,16 @@ Most recently I created my first **web applications** (React + TypeScript) and b
 
 | Area | Technologies |
 |---|---|
-| **Primary language** | C# |
-| **Desktop UI** | Avalonia UI 11, WPF, WinForms |
-| **Web / Hybrid** | React 19, TypeScript, Vite, Tailwind CSS |
+| **Primary languages** | C#, TypeScript, JavaScript, PHP, Java, C |
+| **Desktop UI** | Avalonia UI 11, WPF, WinForms, JavaFX |
+| **Web / Frontend** | React 19, ASP.NET Core Razor Pages, Vite, Tailwind CSS |
 | **Server-side web** | PHP 8.0+, HTML5, CSS3, vanilla JavaScript |
-| **Runtime** | .NET 10, .NET 9, .NET Framework 4.8 |
-| **Web rendering** | WebViewControl-Avalonia (Chromium), CefSharp, Microsoft WebView2 |
-| **Local AI** | LLamaSharp, Gemma 3 1B, Whisper.net |
-| **Automation** | Microsoft Playwright |
-| **Database** | LiteDB, Windows DPAPI (AES-256) |
+| **Runtime** | .NET 11, .NET 10, .NET 9, .NET Framework 4.8 |
+| **Local AI** | LLamaSharp, Gemma 3 (1B / 270m) |
+| **Database & Security** | LiteDB, SQLite, Windows DPAPI, AES-256 Encryption |
 | **Compiler tools** | Microsoft Roslyn, MSBuild |
-| **Media** | LibVLCSharp |
-| **Hardware monitoring** | LibreHardwareMonitor, WMI |
+| **Media & Graphics** | LibVLCSharp, NAudio, SkiaSharp |
+| **Hardware & Embedded** | LibreHardwareMonitor, WMI, ESP32 / nanoFramework |
 | **Source control** | LibGit2, Octokit |
 
 ---
@@ -54,32 +52,34 @@ Most recently I created my first **web applications** (React + TypeScript) and b
 2021  ──▶  First C# WinForms apps (Ukraine)
 2022  ──▶  Moved to Germany · continued C# development
 2023  ──▶  Switched to C# WPF · growing app complexity
-2024  ──▶  WPF apps refined · Vetale Browser (WPF legacy) released
+2024  ──▶  WPF desktop apps refined & expanded
 2025  ──▶  Migrated all projects to Avalonia UI
-            Gemma 3 1B local AI integrated
-            11 apps published to Microsoft Store (winter 2025)
-            First React web apps & hybrid Avalonia + React app
-2026  ──▶  PHP portfolio website with 5 interactive mini-apps
+            Local AI (LLamaSharp / Gemma 3) integrated
+            First batch of apps published to Microsoft Store (winter 2025)
+            First React web apps built
+2026  ──▶  Expanded Insait ecosystem (IDE, Audio Player, Notes, Jotbook, Scribeon, Video Creator, Invoice Calc JE)
+            Official platform launched at https://www.insaitapps.eu/
 ```
 
 ---
 
-## 🖥️ Desktop Applications (Microsoft Store)
+## 🖥️ Flagship & Core Desktop Applications (Microsoft Store)
 
-### 🌐 Vetale Browser *(Flagship)*
-> A modern Windows browser with local AI, a highly customizable UI, and built-in tools for power users.
+### 🛠️ Insait Edit — Modular C# IDE *(Flagship)*
+> A modular Windows desktop IDE for creating, editing, building, publishing, and packaging C# / .NET desktop applications.
 
-- Avalonia UI + WebViewControl-Avalonia (Chromium-based rendering)
-- **Embedded Gemma 3 1B local AI** — runs offline, even on older hardware
-- Voice input via Whisper.net pipeline
-- Multi-window tab workflow with drag & drop
-- Built-in DevTools / automation via Microsoft Playwright
-- GDPR-style user agreement & local-only data storage
-- **Target:** .NET 10 · `win-x64`, `win-x86`, `win-arm64`
+- Full Roslyn integration: IntelliSense, code fixes, rename refactoring
+- MSBuild integration: build, run, and publish .NET projects
+- Git & GitHub integration (commit, push, pull, diff, clone)
+- NuGet package manager & MSIX manager built in
+- AXAML live preview for Avalonia UI files
+- Multilingual UI (English, Ukrainian, German, Russian, Turkish)
+- Gemini AI assistant for code help and translation
+- **Stack:** C# · .NET 10 · Avalonia UI · Roslyn · MSBuild · LibGit2 · NuGet.Protocol · Octokit · LiteDB
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20Vetale%20Browser-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P2XG1K9CVMH)
-[![GitHub](https://img.shields.io/badge/GitHub-Vetale--Browser--Official-181717?logo=github)](https://github.com/Developer3421/Vetale-Browser-Official)
-[![Source Code](https://img.shields.io/badge/GitHub-VetaleBrowserCode-181717?logo=github)](https://github.com/Developer3421/VetaleBrowserCode)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20Insait%20Edit%20Modular-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9njhf10qpbx5?hl=en-US&gl=US)
+[![GitHub](https://img.shields.io/badge/GitHub-Insait--Edit--C--Sharp--Modular-181717?logo=github)](https://github.com/Developer3421/Insait-Edit-C-Sharp-Modular)
+[![GitHub Classic](https://img.shields.io/badge/GitHub-Insait--Edit--C--Sharp-181717?logo=github)](https://github.com/Developer3421/Insait-Edit-C-Sharp)
 
 ---
 
@@ -96,19 +96,15 @@ Most recently I created my first **web applications** (React + TypeScript) and b
 
 ---
 
-### 🛠️ Insait Edit — C# IDE
-> A modern, cross-platform IDE for C# and .NET development built on Avalonia UI and the Roslyn compiler platform.
+### 🎵 Insait Audio Player
+> Windows-only MP3 player built with Avalonia UI featuring encrypted storage and playlist management.
 
-- Full Roslyn integration: IntelliSense, code fixes, rename refactoring
-- MSBuild integration: build, run, and publish .NET projects
-- Git & GitHub integration (commit, push, pull, diff, clone)
-- NuGet package manager & MSIX manager built in
-- AXAML live preview for Avalonia UI files
-- Multilingual UI (English, Ukrainian, German, Russian, Turkish)
-- Gemini AI assistant for code help and translation
-- **Stack:** C# · .NET 10 · Avalonia UI  · Roslyn  · MSBuild · LibGit2 · NuGet.Protocol · Octokit · LiteDB 
+- Playlist management & embedded ID3 cover art support
+- SQLite persistence with AES-encrypted storage
+- Native `.mp3` file association support
+- **Stack:** C# · .NET 10 · Avalonia UI · SQLite · AES Encryption
 
-[![GitHub](https://img.shields.io/badge/GitHub-Insait--Edit--C--Sharp-181717?logo=github)](https://github.com/Developer3421/Insait-Edit-C-Sharp)
+[![GitHub](https://img.shields.io/badge/GitHub-Insait--Audio--Player-181717?logo=github)](https://github.com/Developer3421/Insait-Audio-Player)
 
 ---
 
@@ -129,7 +125,7 @@ Most recently I created my first **web applications** (React + TypeScript) and b
 > Hybrid Avalonia C# + React app that translates any language into German with optional Text-to-Speech.
 
 - **Hybrid architecture:** Avalonia desktop shell with embedded React web UI
-- Multi-provider fallback system (MyMemory → Google Translate → Gemini API)
+- Multi-provider fallback system (MyMemory → Google Translate)
 - Local HTTP backend server for the React UI — no Node.js runtime required
 - German TTS via Piper — playback and MP3 export
 - AES-256 + Windows DPAPI encrypted settings
@@ -137,6 +133,14 @@ Most recently I created my first **web applications** (React + TypeScript) and b
 
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20Insait%20Translator-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PH8XTJ8BCJ7)
 [![GitHub](https://img.shields.io/badge/GitHub-Insait_Translator_German-181717?logo=github)](https://github.com/Developer3421/Insait_Translator_German)
+
+---
+
+### 🗒️ Insait Notes & Insait Jotbook
+> Cross-platform note-taking and self-hosted notebook tools.
+
+- **Insait Notes:** Desktop & mobile-ready note-taking app built with Avalonia UI & C# — [Microsoft Store](https://apps.microsoft.com/detail/9pgdwf2rftm8?hl=en-US&gl=US) · [GitHub](https://github.com/Developer3421/Insait-Notes-Android)
+- **Insait Jotbook:** Self-hosted notebooks & folders web app (ASP.NET Core Razor Pages, .NET 11, LiteDB) supporting text, code, drawings, and PDF pages in one place — [GitHub](https://github.com/Developer3421/Insait-Jotbook)
 
 ---
 
@@ -153,7 +157,7 @@ Most recently I created my first **web applications** (React + TypeScript) and b
 
 ---
 
-### 📁 FileManager
+### 📁 Insait File Manager
 > Modern, lightweight file manager with multi-tab navigation.
 
 - Multi-tab navigation with persistent tab restore on startup
@@ -179,38 +183,25 @@ Most recently I created my first **web applications** (React + TypeScript) and b
 
 ---
 
-### ⏱️ VRelaxTimer
-> Lightweight focus and relaxation timer with a local AI text assistant.
+### ⏱️ VRelaxTimer & 🧮 VCalc
+> Minimalist offline utilities for focus and scientific calculations.
 
-- Minimalist UX · Single-file deployment · Fully offline
-- **Stack:** C# · .NET 9 · WPF · LLamaSharp
-
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20VRelaxTimer-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PBNDBFZ1JKK)
-[![GitHub](https://img.shields.io/badge/GitHub-VRelaxTimer-181717?logo=github)](https://github.com/Developer3421/VRelaxTimer)
+- **VRelaxTimer:** Lightweight focus and relaxation timer with a local AI text assistant (C# · .NET 9 · WPF · LLamaSharp) — [Microsoft Store](https://apps.microsoft.com/detail/9PBNDBFZ1JKK) · [GitHub](https://github.com/Developer3421/VRelaxTimer)
+- **VCalc / VCalc JE:** Scientific calculator with full keyboard support and multi-window mode (C# · .NET 10 · WPF & JavaFX editions) — [Microsoft Store (VCalc)](https://apps.microsoft.com/detail/9NCBKT3KXS5F) · [Microsoft Store (VCalc JE)](https://apps.microsoft.com/detail/9mv8p22w9rb2?hl=en-US&gl=US) · [GitHub (C#)](https://github.com/Developer3421/VCalc) · [GitHub (Java)](https://github.com/Developer3421/VCalc-Java)
 
 ---
 
-### 🧮 VCalc — Scientific Calculator
-> Elegant scientific calculator with full keyboard support and multi-window mode.
+## 🧩 More Tools & Creative Apps in the Insait Ecosystem
 
-- sin, cos, tan, log, ln, power, π, e · Numpad support
-- Multiple windows open simultaneously
-- No network access, no telemetry
-- **Stack:** C# · .NET 10 · WPF
-
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20VCalc-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NCBKT3KXS5F)
-[![GitHub](https://img.shields.io/badge/GitHub-VCalc-181717?logo=github)](https://github.com/Developer3421/VCalc)
-
----
-
-### 🌐 Vetale Browser Super Lite
-> Minimalist Chromium-based desktop browser focused on stability and low resource usage.
-
-- Built on CefSharp (embedded Chromium)
-- **Stack:** C# · WPF · .NET Framework 4.8 · CefSharp
-
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20Super%20Lite-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NZPNGDCQX2P)
-[![GitHub](https://img.shields.io/badge/GitHub-Vetale--Browser--SuperLite-181717?logo=github)](https://github.com/Developer3421/Vetale-Browser-SuperLite)
+| Application | Platform / Stack | Description | Links |
+|---|---|---|---|
+| **Insait Apps Desktop** | C# · .NET 10 · Avalonia UI | Cross-platform desktop client for the Insait Apps web platform | [GitHub](https://github.com/Developer3421/insait-apps) |
+| **Insait Edit ImageCreator** | C# · Avalonia UI | Image creation & editing tool | [Microsoft Store](https://apps.microsoft.com/detail/9n2szrcpczs5?hl=en-US&gl=US) · [GitHub](https://github.com/Developer3421/Insait-Edit-ImageCreator) |
+| **Insait Book Creator** | C# · Avalonia UI | Desktop tool for creating and formatting digital books | [GitHub](https://github.com/Developer3421/Insait-Book-Creator) |
+| **Insait Scribeon** | C# · Avalonia UI | Offline PDF reader that shows PDFs as a two-page book spread, with tabs, sessions and spread export to PDF | [Microsoft Store](https://apps.microsoft.com/detail/9p5869dwzgpb?hl=en-US&gl=US) |
+| **Insait Video Creator** | C# · Avalonia UI | Free desktop tool that builds MP4 videos from AXAML frames, video clips, images and audio on a multi-track timeline | [Microsoft Store](https://apps.microsoft.com/detail/9phtvhwt8trk?hl=en-US&gl=US) |
+| **Insait Invoice Calc (JE)** | Java · JavaFX | Offline batch price calculator (unit price × quantity) with discount and VAT | [Microsoft Store](https://apps.microsoft.com/detail/9mst6kh7kdqn?hl=en-US&gl=US) · [GitHub](https://github.com/Developer3421/InsaitInvoiceCalc) |
+| **Insait Web Converters & Tools** | TypeScript · React | Browser utilities: JPG-to-PNG, Icon-to-Image, Image-to-ICO, PDF Tool, Password Manager | [GitHub](https://github.com/Developer3421?tab=repositories&q=insait) |
 
 ---
 
@@ -222,73 +213,17 @@ Rich-text editor in the browser — the web counterpart of the desktop Insait Te
 
 🔗 [webinsaittexteditor--Developer3421.github.app](https://webinsaittexteditor--Developer3421.github.app)
 
-### ♟️ Chess & Translate
-Chess game with integrated real-time multilingual translation — powered by an LLM.
-- React 19 · TypeScript · Spark Runtime SDK (LLM + KV Storage)
+### 🌐 Insait Apps Platform & IDE Website
+Official portal and documentation hub for the Insait software suite.
+- TypeScript · React
 
-🔗 [chess-translator-app--Developer3421.github.app](https://chess-translator-app--Developer3421.github.app)
+🔗 [insaitapps.eu](https://www.insaitapps.eu/) · [InsaitEditIDEwebsite](https://github.com/Developer3421/InsaitEditIDEwebsite)
 
-### 🔑 Password Generator
-Secure, client-side password generator — no data leaves the browser.
-- React 19 · TypeScript · Vite · Tailwind CSS
-
-🔗 [password-generator--Developer3421.github.app](https://password-generator--Developer3421.github.app)
-
----
-
-## 🐘 PHP Web Applications
-
-### 🌐 PHP Portfolio Website
-> Personal portfolio website built with pure PHP — no frameworks, bilingual (EN/DE), dark theme, and five interactive mini-apps.
-
-- **Bilingual interface** — switch between English and German (session-based)
-- **Dark theme** — purple/orange colour scheme with CSS custom properties
-- **Responsive layout** — fluid grids and `clamp()` typography
-- **Stack:** PHP 8.0+, HTML5, CSS3, vanilla JavaScript
-
-**Interactive Mini-Apps:**
-
-| App | Description |
-|---|---|
-| 🧮 Calculator | Arithmetic calculator with operator precedence — custom expression parser, no `eval()` |
-| 📋 To-Do List | Task manager with localStorage persistence, timestamps and completion toggling |
-| 🎯 PHP Quiz | 10-question PHP knowledge quiz with server-side session state and progress bar |
-| ⚖️ BMI Calculator | Metric & imperial BMI calculator with category classification and health tips |
-| 🔄 Unit Converter | Converts temperature, length, weight and volume using PHP 8 `match` expressions |
+### 🐘 PHP Portfolio Website
+Personal portfolio website built with pure PHP — no frameworks, bilingual (EN/DE), dark theme, and five interactive mini-apps (Arithmetic Parser Calculator, LocalStorage To-Do List, Session PHP Quiz, BMI Calculator, PHP 8 `match` Unit Converter).
+- PHP 8.0+ · HTML5 · CSS3 · vanilla JavaScript
 
 [![GitHub](https://img.shields.io/badge/GitHub-PhpPortfolioWebsite-181717?logo=github)](https://github.com/Developer3421/PhpPortfolioWebsite)
-
----
-
-## 🏛️ Legacy / Historical Projects
-
-| Project | Year | Description |
-|---|---|---|
-| [Vetale Browser Legacy (WPF, 2024)](https://github.com/Developer3421/Vetale-Browser-Legacy-WPF-2024-) | 2024 | First-generation WPF browser using Microsoft WebView2 — foundation for all later versions |
-| [Test](https://github.com/Developer3421/Test) | 2021 | First repository ever created — a historic milestone |
-
----
-
-## 📊 All Repositories
-
-| Repository | Language | Description |
-|---|---|---|
-| [Vetale-Browser-Official](https://github.com/Developer3421/Vetale-Browser-Official) | — | Flagship browser (docs & distribution) |
-| [VetaleBrowserCode](https://github.com/Developer3421/VetaleBrowserCode) | C# | Vetale Browser source code |
-| [Insait-Text-Editor](https://github.com/Developer3421/Insait-Text-Editor) | C# | AI-powered text editor |
-| [Insait-Edit-C-Sharp](https://github.com/Developer3421/Insait-Edit-C-Sharp) | C# | Full-featured C# IDE |
-| [Insait-Video-Player](https://github.com/Developer3421/Insait-Video-Player) | C# | Desktop video player |
-| [Insait_Translator_German](https://github.com/Developer3421/Insait_Translator_German) | C# | Hybrid translator (Avalonia + React) |
-| [german-b1-step-further](https://github.com/Developer3421/german-b1-step-further) | C# | German B1 learning app |
-| [FileManager](https://github.com/Developer3421/FileManager) | C# | Multi-tab file manager |
-| [V-Task](https://github.com/Developer3421/V-Task) | C# | System resource monitor |
-| [VRelaxTimer](https://github.com/Developer3421/VRelaxTimer) | C# | Relaxation timer with AI |
-| [VCalc](https://github.com/Developer3421/VCalc) | C# | Scientific calculator |
-| [Vetale-Browser-SuperLite](https://github.com/Developer3421/Vetale-Browser-SuperLite) | C# | Minimal Chromium browser |
-| [Vetale-Browser-Legacy-WPF-2024-](https://github.com/Developer3421/Vetale-Browser-Legacy-WPF-2024-) | — | Historical WPF browser |
-| [Web-Projects](https://github.com/Developer3421/Web-Projects) | — | React web apps collection |
-| [PhpPortfolioWebsite](https://github.com/Developer3421/PhpPortfolioWebsite) | PHP | PHP portfolio with 5 interactive mini-apps |
-| [CSharp-Portfolio](https://github.com/Developer3421/CSharp-Portfolio) | — | HR portfolio with Store statistics |
 
 ---
 
@@ -298,13 +233,13 @@ Secure, client-side password generator — no data leaves the browser.
 
 ## Über mich
 
-Ich bin **Oleg Kurylo**, ein autodidaktischer C#-Desktop-Entwickler aus der **Ukraine**, der aktuell in **Deutschland** lebt.
+Ich bin **Oleg Kurylo**, ein autodidaktischer C#-Desktop- und Full-Stack-Entwickler aus der **Ukraine**, der aktuell in **Deutschland** lebt.
 
-Meine Entwicklerreise begann **2021** mit kleinen C#-**WinForms**-Anwendungen. Nach meiner Übersiedlung nach Deutschland im Jahr **2022** entwickelte ich mich weiter und arbeitete **2023–2024** an fortgeschritteneren C#-**WPF**-Projekten. Im Jahr **2025** migrierte ich alle Projekte auf das plattformübergreifende **Avalonia UI**-Framework und schloss alle Desktop-Apps ab. Im Winter **2025** begann ich, meine Apps im **Microsoft Store** zu veröffentlichen.
+Meine Entwicklerreise begann **2021** mit kleinen C#-**WinForms**-Anwendungen. Nach meiner Übersiedlung nach Deutschland im Jahr **2022** entwickelte ich mich weiter und arbeitete **2023–2024** an fortgeschritteneren C#-**WPF**-Projekten. Im Jahr **2025** migrierte ich alle Projekte auf das plattformübergreifende **Avalonia UI**-Framework und vervollständigte mein Desktop-Ökosystem. Seit Winter **2025** und im gesamten Jahr **2026** habe ich meine Präsenz im **Microsoft Store** auf 236 Märkte ausgebaut.
 
-Heute verfüge ich über **11 einzigartige Desktop-Anwendungen** im Microsoft Store, die alle auf einer *Multi-Window-Philosophie* basieren und entweder **externe APIs** oder **lokale KI**-Komponenten integrieren. Mein Hauptprojekt ist **Vetale Browser** — ein vollwertiger Avalonia/Chromium-Browser mit eingebettetem **Gemma 3 1B**-KI-Modell, das auch auf älterer Hardware offline läuft. Die offizielle **Insait Apps**-Plattform-Website ist unter [insaitplatform.mywebcommunity.org](http://insaitplatform.mywebcommunity.org) erreichbar.
+Mein Ökosystem basiert auf einer *Multi-Window-, Offline-First- und datenschutzorientierten Philosophie* mit integrierten **lokalen KI-Modellen** oder **externen APIs**. Mein Schwerpunkt liegt auf der **Insait**-Suite für Produktivitäts-, Entwickler- und Medien-Tools — angeführt von **Insait Edit** (einer modularen C#/.NET-IDE) und dem **Insait Text Editor**. Die offizielle **Insait Apps**-Plattform-Website ist unter [**insaitapps.eu**](https://www.insaitapps.eu/) erreichbar.
 
-Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie eine **hybride Avalonia C# + React**-Desktop-Applikation entwickelt. Anfang **2026** entwickelte ich zusätzlich eine **PHP-Portfolio-Website** mit fünf interaktiven Mini-Apps (Rechner, Aufgabenliste, Quiz, BMI-Rechner, Einheitenkonverter) — ausschließlich in reinem PHP ohne externe Frameworks.
+Neben Desktop-Software entwickle ich **Web-Anwendungen** (React + TypeScript), selbstgehostete **ASP.NET Core**-Web-Tools sowie plattformübergreifende **JavaFX**-Dienstprogramme.
 
 ---
 
@@ -312,18 +247,16 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 
 | Bereich | Technologien |
 |---|---|
-| **Hauptsprache** | C# |
-| **Desktop-UI** | Avalonia UI 11, WPF, WinForms |
-| **Web / Hybrid** | React 19, TypeScript, Vite, Tailwind CSS |
+| **Hauptsprachen** | C#, TypeScript, JavaScript, PHP, Java, C |
+| **Desktop-UI** | Avalonia UI 11, WPF, WinForms, JavaFX |
+| **Web / Frontend** | React 19, ASP.NET Core Razor Pages, Vite, Tailwind CSS |
 | **Serverseitiges Web** | PHP 8.0+, HTML5, CSS3, vanilla JavaScript |
-| **Laufzeit** | .NET 10, .NET 9, .NET Framework 4.8 |
-| **Web-Rendering** | WebViewControl-Avalonia (Chromium), CefSharp, Microsoft WebView2 |
-| **Lokale KI** | LLamaSharp, Gemma 3 1B, Whisper.net |
-| **Automatisierung** | Microsoft Playwright |
-| **Datenbank** | LiteDB, Windows DPAPI (AES-256) |
+| **Laufzeit** | .NET 11, .NET 10, .NET 9, .NET Framework 4.8 |
+| **Lokale KI** | LLamaSharp, Gemma 3 (1B / 270m) |
+| **Datenbank & Sicherheit** | LiteDB, SQLite, Windows DPAPI, AES-256-Verschlüsselung |
 | **Compiler-Tools** | Microsoft Roslyn, MSBuild |
-| **Medien** | LibVLCSharp |
-| **Hardware-Monitoring** | LibreHardwareMonitor, WMI |
+| **Medien & Grafik** | LibVLCSharp, NAudio, SkiaSharp |
+| **Hardware & Embedded** | LibreHardwareMonitor, WMI, ESP32 / nanoFramework |
 | **Versionskontrolle** | LibGit2, Octokit |
 
 ---
@@ -334,32 +267,34 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 2021  ──▶  Erste C# WinForms-Projekte (Ukraine)
 2022  ──▶  Umzug nach Deutschland · C#-Entwicklung fortgesetzt
 2023  ──▶  Wechsel zu C# WPF · wachsende App-Komplexität
-2024  ──▶  WPF-Apps verfeinert · Vetale Browser (WPF Legacy) veröffentlicht
+2024  ──▶  WPF-Desktop-Apps verfeinert & erweitert
 2025  ──▶  Alle Projekte auf Avalonia UI migriert
-            Gemma 3 1B lokal-KI integriert
-            11 Apps im Microsoft Store veröffentlicht (Winter 2025)
-            Erste React-Web-Apps & hybride Avalonia + React App
-2026  ──▶  PHP-Portfolio-Website mit 5 interaktiven Mini-Apps
+            Lokale KI (LLamaSharp / Gemma 3) integriert
+            Erste Apps im Microsoft Store veröffentlicht (Winter 2025)
+            Erste React-Web-Apps entwickelt
+2026  ──▶  Insait-Ökosystem erweitert (IDE, Audio Player, Notes, Jotbook, Scribeon, Video Creator, Invoice Calc JE)
+            Offizielle Plattform gestartet unter https://www.insaitapps.eu/
 ```
 
 ---
 
-## 🖥️ Desktop-Anwendungen (Microsoft Store)
+## 🖥️ Flaggschiff- & Kern-Desktop-Anwendungen (Microsoft Store)
 
-### 🌐 Vetale Browser *(Flagship)*
-> Moderner Windows-Browser mit lokaler KI, hochgradig anpassbarer Benutzeroberfläche und integrierten Tools für Power-User.
+### 🛠️ Insait Edit — Modular C# IDE *(Flaggschiff)*
+> Eine modulare Windows-Desktop-IDE zum Erstellen, Bearbeiten, Kompilieren, Veröffentlichen und Paketieren von C#- / .NET-Desktop-Anwendungen.
 
-- Avalonia UI + WebViewControl-Avalonia (Chromium-basiertes Rendering)
-- **Eingebettetes Gemma 3 1B lokal-KI-Modell** — offline, auch auf älterer Hardware
-- Spracheingabe via Whisper.net-Pipeline
-- Multi-Window-Tab-Workflow mit Drag & Drop
-- Integrierte DevTools / Automatisierung via Microsoft Playwright
-- DSGVO-konformes Benutzerabkommen & lokale Datenspeicherung
-- **Ziel:** .NET 10 · `win-x64`, `win-x86`, `win-arm64`
+- Vollständige Roslyn-Integration: IntelliSense, Code-Fixes, symbolweites Umbenennen
+- MSBuild-Integration zum Erstellen, Ausführen und Veröffentlichen von .NET-Projekten
+- Git- und GitHub-Integration (Commit, Push, Pull, Diff, Klonen)
+- NuGet-Paketverwaltung und MSIX-Manager direkt in der IDE
+- AXAML-Live-Vorschau für Avalonia-UI-Dateien
+- Mehrsprachige Oberfläche (Englisch, Ukrainisch, Deutsch, Russisch, Türkisch)
+- Gemini-KI-Assistent für Code-Unterstützung und Übersetzung
+- **Stack:** C# · .NET 10 · Avalonia UI · Roslyn · MSBuild · LibGit2 · NuGet.Protocol · Octokit · LiteDB
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Vetale%20Browser%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P2XG1K9CVMH)
-[![GitHub](https://img.shields.io/badge/GitHub-Vetale--Browser--Official-181717?logo=github)](https://github.com/Developer3421/Vetale-Browser-Official)
-[![Quellcode](https://img.shields.io/badge/GitHub-VetaleBrowserCode-181717?logo=github)](https://github.com/Developer3421/VetaleBrowserCode)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Insait%20Edit%20Modular-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9njhf10qpbx5?hl=en-US&gl=US)
+[![GitHub](https://img.shields.io/badge/GitHub-Insait--Edit--C--Sharp--Modular-181717?logo=github)](https://github.com/Developer3421/Insait-Edit-C-Sharp-Modular)
+[![GitHub Classic](https://img.shields.io/badge/GitHub-Insait--Edit--C--Sharp-181717?logo=github)](https://github.com/Developer3421/Insait-Edit-C-Sharp)
 
 ---
 
@@ -371,26 +306,20 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 - Mehrsprachige Benutzeroberfläche
 - **Stack:** C# · .NET 10 · Avalonia UI · LLamaSharp · LiteDB · SkiaSharp
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Insait%20Text%20Editor%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PMDTL9PRP7J)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Insait%20Text%20Editor-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PMDTL9PRP7J)
 [![GitHub](https://img.shields.io/badge/GitHub-Insait--Text--Editor-181717?logo=github)](https://github.com/Developer3421/Insait-Text-Editor)
 
 ---
 
-### 🛠️ Insait Edit — C#-IDE
-> Moderne, plattformübergreifende Entwicklungsumgebung für C# und .NET auf Basis von Avalonia UI und der Roslyn-Compiler-Plattform.
+### 🎵 Insait Audio Player
+> Windows-MP3-Player auf Basis von Avalonia UI mit verschlüsselter Speicherung und Playlist-Verwaltung.
 
-- Vollständige Roslyn-Integration: IntelliSense, Code-Fixes, symbolweites Umbenennen
-- MSBuild-Integration zum Erstellen, Ausführen und Veröffentlichen von .NET-Projekten
-- Eingebetteter ConPTY-Terminal-Emulator mit ANSI-Rendering
-- Git- und GitHub-Integration (Commit, Push, Pull, Diff, Klonen)
-- NuGet-Paketverwaltung und MSIX-Manager direkt in der IDE
-- ESP32-/nanoFramework-Unterstützung mit visuellem LED-Panel-Designer
-- AXAML-Live-Vorschau für Avalonia-UI-Dateien
-- Mehrsprachige Oberfläche (Englisch, Ukrainisch, Deutsch, Russisch, Türkisch)
-- Gemini-KI-Assistent für Code-Unterstützung
-- **Stack:** C# · .NET 10 · Avalonia UI 11.3 · Roslyn 5.0 · MSBuild · LibGit2 · NuGet.Protocol · Octokit · LiteDB · nanoFramework
+- Playlist-Verwaltung & Unterstützung für eingebettete ID3-Coverbilder
+- SQLite-Persistenz mit AES-verschlüsselter Speicherung
+- Native `.mp3`-Dateizuordnung
+- **Stack:** C# · .NET 10 · Avalonia UI · SQLite · AES-Verschlüsselung
 
-[![GitHub](https://img.shields.io/badge/GitHub-Insait--Edit--C--Sharp-181717?logo=github)](https://github.com/Developer3421/Insait-Edit-C-Sharp)
+[![GitHub](https://img.shields.io/badge/GitHub-Insait--Audio--Player-181717?logo=github)](https://github.com/Developer3421/Insait-Audio-Player)
 
 ---
 
@@ -402,7 +331,7 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 - Untertitelverwaltung und Audiospurauswahl
 - **Stack:** C# · .NET 10 · Avalonia UI 11.3 · LibVLCSharp · LiteDB · Windows DPAPI
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Insait%20Video%20Player%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PKXCQFWDNFQ)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Insait%20Video%20Player-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PKXCQFWDNFQ)
 [![GitHub](https://img.shields.io/badge/GitHub-Insait--Video--Player-181717?logo=github)](https://github.com/Developer3421/Insait-Video-Player)
 
 ---
@@ -411,14 +340,22 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 > Hybride Avalonia C# + React App zum Übersetzen beliebiger Sprachen ins Deutsche mit optionaler Text-to-Speech-Funktion.
 
 - **Hybride Architektur:** Avalonia-Desktop-Shell mit eingebettetem React-Web-UI
-- Anbieter-Fallback-System (MyMemory → Google Translate → Gemini API)
+- Anbieter-Fallback-System (MyMemory → Google Translate)
 - Lokaler HTTP-Backend-Server für die React-UI — kein Node.js zur Laufzeit erforderlich
 - Deutsch-TTS via Piper — Wiedergabe und MP3-Export
 - AES-256 + Windows-DPAPI-verschlüsselte Einstellungen
 - **Stack:** C# · .NET 10 · Avalonia UI 11 · ReactiveUI · React/Vite · LiteDB · Piper TTS · NAudio · AES-256
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Insait%20Translator%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PH8XTJ8BCJ7)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Insait%20Translator-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PH8XTJ8BCJ7)
 [![GitHub](https://img.shields.io/badge/GitHub-Insait_Translator_German-181717?logo=github)](https://github.com/Developer3421/Insait_Translator_German)
+
+---
+
+### 🗒️ Insait Notes & Insait Jotbook
+> Plattformübergreifende Notiz-Tools und selbstgehostete Notizbuch-Anwendungen.
+
+- **Insait Notes:** Desktop- und mobilfähige Notiz-App mit Avalonia UI & C# — [Microsoft Store](https://apps.microsoft.com/detail/9pgdwf2rftm8?hl=en-US&gl=US) · [GitHub](https://github.com/Developer3421/Insait-Notes-Android)
+- **Insait Jotbook:** Selbstgehostete Notizbuch- & Ordner-Web-App (ASP.NET Core Razor Pages, .NET 11, LiteDB) für Text, Code, Zeichnungen und PDF-Seiten an einem Ort — [GitHub](https://github.com/Developer3421/Insait-Jotbook)
 
 ---
 
@@ -430,12 +367,12 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 - Gemma-3-270m lokale KI für personalisierte Lernunterstützung
 - **Stack:** C# · .NET 10 · Avalonia UI · LiteDB · LLamaSharp
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-German%20B1%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P6F8KJJWTJ5)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-German%20B1-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P6F8KJJWTJ5)
 [![GitHub](https://img.shields.io/badge/GitHub-german--b1--step--further-181717?logo=github)](https://github.com/Developer3421/german-b1-step-further)
 
 ---
 
-### 📁 FileManager
+### 📁 Insait File Manager
 > Moderner, leichtgewichtiger Dateimanager mit Multi-Tab-Navigation.
 
 - Multi-Tab-Navigation mit persistenter Tab-Wiederherstellung beim Start
@@ -444,7 +381,7 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 - Mehrsprachig (Englisch, Ukrainisch, Deutsch)
 - **Stack:** C# · .NET · Avalonia UI
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-FileManager%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PH9GFGXJDHK)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-FileManager-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PH9GFGXJDHK)
 [![GitHub](https://img.shields.io/badge/GitHub-FileManager-181717?logo=github)](https://github.com/Developer3421/FileManager)
 
 ---
@@ -456,43 +393,30 @@ Kürzlich habe ich meine ersten **Web-Anwendungen** (React + TypeScript) sowie e
 - Keine Telemetrie, kein Netzwerkzugriff — alle Daten verbleiben lokal
 - **Stack:** C# · .NET 10 · Avalonia UI 11.3 · LibreHardwareMonitor · LiteDB · WMI
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-V--Task%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P405177WBX9)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-V--Task-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P405177WBX9)
 [![GitHub](https://img.shields.io/badge/GitHub-V--Task-181717?logo=github)](https://github.com/Developer3421/V-Task)
 
 ---
 
-### ⏱️ VRelaxTimer
-> Leichtgewichtige Desktop-Anwendung für Fokus und Entspannung mit lokalem KI-Textassistenten.
+### ⏱️ VRelaxTimer & 🧮 VCalc
+> Minimalistische Offline-Tools für Fokus und wissenschaftliche Berechnungen.
 
-- Minimalistisches UX · Single-File-Deployment · Vollständig offline
-- **Stack:** C# · .NET 9 · WPF · LLamaSharp
-
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-VRelaxTimer%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PBNDBFZ1JKK)
-[![GitHub](https://img.shields.io/badge/GitHub-VRelaxTimer-181717?logo=github)](https://github.com/Developer3421/VRelaxTimer)
+- **VRelaxTimer:** Leichtgewichtiger Fokus- und Entspannungstimer mit lokalem KI-Textassistenten (C# · .NET 9 · WPF · LLamaSharp) — [Microsoft Store](https://apps.microsoft.com/detail/9PBNDBFZ1JKK) · [GitHub](https://github.com/Developer3421/VRelaxTimer)
+- **VCalc / VCalc JE:** Wissenschaftlicher Taschenrechner mit vollständiger Tastaturunterstützung und Multi-Window-Modus (C# · .NET 10 · WPF & JavaFX-Editionen) — [Microsoft Store (VCalc)](https://apps.microsoft.com/detail/9NCBKT3KXS5F) · [Microsoft Store (VCalc JE)](https://apps.microsoft.com/detail/9mv8p22w9rb2?hl=en-US&gl=US) · [GitHub (C#)](https://github.com/Developer3421/VCalc) · [GitHub (Java)](https://github.com/Developer3421/VCalc-Java)
 
 ---
 
-### 🧮 VCalc — Wissenschaftlicher Taschenrechner
-> Eleganter wissenschaftlicher Taschenrechner mit vollständiger Tastaturunterstützung und Multi-Window-Modus.
+## 🧩 Weitere Tools & Kreativ-Apps im Insait-Ökosystem
 
-- sin, cos, tan, log, ln, Potenz, π, e · Nummernblock-Unterstützung
-- Mehrere Fenster gleichzeitig geöffnet
-- Kein Netzwerkzugriff, keine Telemetrie
-- **Stack:** C# · .NET 10 · WPF
-
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-VCalc%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NCBKT3KXS5F)
-[![GitHub](https://img.shields.io/badge/GitHub-VCalc-181717?logo=github)](https://github.com/Developer3421/VCalc)
-
----
-
-### 🌐 Vetale Browser Super Lite
-> Minimalistischer Chromium-basierter Desktop-Browser mit Fokus auf Stabilität und geringer Ressourcennutzung.
-
-- Basiert auf CefSharp (eingebettetes Chromium)
-- **Stack:** C# · WPF · .NET Framework 4.8 · CefSharp
-
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Super%20Lite%20herunterladen-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NZPNGDCQX2P)
-[![GitHub](https://img.shields.io/badge/GitHub-Vetale--Browser--SuperLite-181717?logo=github)](https://github.com/Developer3421/Vetale-Browser-SuperLite)
+| Anwendung | Plattform / Stack | Beschreibung | Links |
+|---|---|---|---|
+| **Insait Apps Desktop** | C# · .NET 10 · Avalonia UI | Plattformübergreifender Desktop-Client für die Insait-Apps-Webplattform | [GitHub](https://github.com/Developer3421/insait-apps) |
+| **Insait Edit ImageCreator** | C# · Avalonia UI | Bildbearbeitungs- und Erstellungstool | [Microsoft Store](https://apps.microsoft.com/detail/9n2szrcpczs5?hl=en-US&gl=US) · [GitHub](https://github.com/Developer3421/Insait-Edit-ImageCreator) |
+| **Insait Book Creator** | C# · Avalonia UI | Desktop-Tool zum Erstellen und Formatieren digitaler Bücher | [GitHub](https://github.com/Developer3421/Insait-Book-Creator) |
+| **Insait Scribeon** | C# · Avalonia UI | Offline-PDF-Reader, der PDFs als zweiseitige Buchansicht darstellt – mit Tabs, Sitzungen und Export der Doppelseite als PDF | [Microsoft Store](https://apps.microsoft.com/detail/9p5869dwzgpb?hl=en-US&gl=US) |
+| **Insait Video Creator** | C# · Avalonia UI | Kostenloses Desktop-Tool, das MP4-Videos aus AXAML-Frames, Videoclips, Bildern und Audio auf einer Mehrspur-Timeline erstellt | [Microsoft Store](https://apps.microsoft.com/detail/9phtvhwt8trk?hl=en-US&gl=US) |
+| **Insait Invoice Calc (JE)** | Java · JavaFX | Offline-Rechner für Mengenpreise (Stückpreis × Menge) mit Rabatt und MwSt. | [Microsoft Store](https://apps.microsoft.com/detail/9mst6kh7kdqn?hl=en-US&gl=US) · [GitHub](https://github.com/Developer3421/InsaitInvoiceCalc) |
+| **Insait Web-Konverter & Tools** | TypeScript · React | Browser-Tools: JPG-zu-PNG, Icon-zu-Bild, Bild-zu-ICO, PDF-Tool, Passwort-Manager | [GitHub](https://github.com/Developer3421?tab=repositories&q=insait) |
 
 ---
 
@@ -504,79 +428,23 @@ Rich-Text-Editor im Browser — die Web-Version des Desktop Insait Text Editors.
 
 🔗 [webinsaittexteditor--Developer3421.github.app](https://webinsaittexteditor--Developer3421.github.app)
 
-### ♟️ Chess & Translate
-Schachspiel mit integrierter Echtzeit-Mehrsprachen-Übersetzung — KI-gestützt.
-- React 19 · TypeScript · Spark Runtime SDK (LLM + KV Storage)
+### 🌐 Insait Apps Plattform & IDE-Website
+Offizielles Portal und Dokumentations-Hub für die Insait-Software-Suite.
+- TypeScript · React
 
-🔗 [chess-translator-app--Developer3421.github.app](https://chess-translator-app--Developer3421.github.app)
+🔗 [insaitapps.eu](https://www.insaitapps.eu/) · [InsaitEditIDEwebsite](https://github.com/Developer3421/InsaitEditIDEwebsite)
 
-### 🔑 Password Generator
-Sicherer, clientseitiger Passwort-Generator — keine Daten verlassen den Browser.
-- React 19 · TypeScript · Vite · Tailwind CSS
-
-🔗 [password-generator--Developer3421.github.app](https://password-generator--Developer3421.github.app)
-
----
-
-## 🐘 PHP-Webanwendungen
-
-### 🌐 PHP-Portfolio-Website
-> Persönliche Portfolio-Website in reinem PHP — kein Framework, zweisprachig (EN/DE), Dark Theme und fünf interaktive Mini-Apps.
-
-- **Zweisprachige Oberfläche** — jederzeit zwischen Englisch und Deutsch wechselbar (session-basiert)
-- **Dark Theme** — lila/orangefarbenes Farbschema mit CSS Custom Properties
-- **Responsives Layout** — Fluid Grids und `clamp()`-Typografie für alle Bildschirmgrößen
-- **Stack:** PHP 8.0+, HTML5, CSS3, vanilla JavaScript
-
-**Interaktive Mini-Apps:**
-
-| App | Beschreibung |
-|---|---|
-| 🧮 Rechner | Arithmetischer Rechner mit Operatorpriorität — sicherer benutzerdefinierter Parser, kein `eval()` |
-| 📋 Aufgabenliste | Aufgabenmanager mit localStorage-Persistenz, Zeitstempeln und Erledigungsfunktion |
-| 🎯 PHP-Quiz | 10-Fragen-PHP-Quiz mit serverseitigem Session-Tracking und Fortschrittsanzeige |
-| ⚖️ BMI-Rechner | BMI-Rechner für metrische & imperiale Einheiten mit Kategorieklassifizierung und Gesundheitstipps |
-| 🔄 Einheitenkonverter | Konvertiert Temperatur, Länge, Gewicht und Volumen mit PHP 8 `match`-Ausdrücken |
+### 🐘 PHP-Portfolio-Website
+Persönliche Portfolio-Website in reinem PHP — kein Framework, zweisprachig (EN/DE), Dark Theme und fünf interaktive Mini-Apps (Arithmetik-Rechner mit eigenem Parser, Aufgabenliste mit LocalStorage, PHP-Quiz mit Session-Tracking, BMI-Rechner, Einheitenkonverter mit PHP 8 `match`).
+- PHP 8.0+ · HTML5 · CSS3 · vanilla JavaScript
 
 [![GitHub](https://img.shields.io/badge/GitHub-PhpPortfolioWebsite-181717?logo=github)](https://github.com/Developer3421/PhpPortfolioWebsite)
 
 ---
 
-## 🏛️ Legacy- / Historische Projekte
-
-| Projekt | Jahr | Beschreibung |
-|---|---|---|
-| [Vetale Browser Legacy (WPF, 2024)](https://github.com/Developer3421/Vetale-Browser-Legacy-WPF-2024-) | 2024 | Erste WPF-Browser-Generation mit Microsoft WebView2 — Grundlage für alle späteren Versionen |
-| [Test](https://github.com/Developer3421/Test) | 2021 | Allererste Repository — ein historischer Meilenstein |
-
----
-
-## 📊 Alle Repositories
-
-| Repository | Sprache | Beschreibung |
-|---|---|---|
-| [Vetale-Browser-Official](https://github.com/Developer3421/Vetale-Browser-Official) | — | Flagship-Browser (Docs & Distribution) |
-| [VetaleBrowserCode](https://github.com/Developer3421/VetaleBrowserCode) | C# | Vetale Browser Quellcode |
-| [Insait-Text-Editor](https://github.com/Developer3421/Insait-Text-Editor) | C# | KI-gestützter Texteditor |
-| [Insait-Edit-C-Sharp](https://github.com/Developer3421/Insait-Edit-C-Sharp) | C# | Vollständige C#-IDE |
-| [Insait-Video-Player](https://github.com/Developer3421/Insait-Video-Player) | C# | Desktop-Videoplayer |
-| [Insait_Translator_German](https://github.com/Developer3421/Insait_Translator_German) | C# | Hybrid-Übersetzer (Avalonia + React) |
-| [german-b1-step-further](https://github.com/Developer3421/german-b1-step-further) | C# | Deutschlern-App B1 |
-| [FileManager](https://github.com/Developer3421/FileManager) | C# | Multi-Tab-Dateimanager |
-| [V-Task](https://github.com/Developer3421/V-Task) | C# | Systemressourcen-Monitor |
-| [VRelaxTimer](https://github.com/Developer3421/VRelaxTimer) | C# | Entspannungstimer mit KI |
-| [VCalc](https://github.com/Developer3421/VCalc) | C# | Wissenschaftlicher Taschenrechner |
-| [Vetale-Browser-SuperLite](https://github.com/Developer3421/Vetale-Browser-SuperLite) | C# | Minimaler Chromium-Browser |
-| [Vetale-Browser-Legacy-WPF-2024-](https://github.com/Developer3421/Vetale-Browser-Legacy-WPF-2024-) | — | Historischer WPF-Browser |
-| [Web-Projects](https://github.com/Developer3421/Web-Projects) | — | React-Web-App-Sammlung |
-| [PhpPortfolioWebsite](https://github.com/Developer3421/PhpPortfolioWebsite) | PHP | PHP-Portfolio mit 5 interaktiven Mini-Apps |
-| [CSharp-Portfolio](https://github.com/Developer3421/CSharp-Portfolio) | — | HR-Portfolio mit Store-Statistiken |
-
----
-
 <div align="center">
 
-**© 2021–2026 Oleg Kurylo** · 🇺🇦 Ukraine · ��🇪 Germany
+**© 2021–2026 Oleg Kurylo** · 🇺🇦 Ukraine · 🇩🇪 Germany
 
 *Self-taught · Privacy-first · Local-AI advocate*
 
